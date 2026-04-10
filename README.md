@@ -1,4 +1,11 @@
-## Hi there 👋
+## 👋 About Me
+
+🦋 Hi there! I’m a **Flutter developer** and a **machine learning student**  
+studying at **Damascus University, Syria**. 🎓💡
+
+🚀 I’m passionate about technology, creativity, and lifelong learning.  
+Every day is an adventure to explore, grow, and become better! 🌱
+
 
 <!--
 **naemaMohammad/naemaMohammad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
